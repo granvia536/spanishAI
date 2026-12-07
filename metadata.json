@@ -1,0 +1,6 @@
+{
+  "name": "Castellano Diario — Spanish Tutor",
+  "description": "Personal upper-A2 to B1 Castilian Spanish daily tutor with Android Jetpack Compose app and OpenAI Responses API marking backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

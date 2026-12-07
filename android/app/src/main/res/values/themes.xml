@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.CastellanoDiario" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/almond_background</item>
+    </style>
+</resources>
